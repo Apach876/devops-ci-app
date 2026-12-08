@@ -6,7 +6,7 @@ from app import create_app
 
 
 @pytest.fixture()
-def client():
+def client_fixture():
     """Создаёт изолированный тестовый клиент Flask."""
     app = create_app()
     app.config.update(TESTING=True)
