@@ -21,7 +21,7 @@ def create_app():
             status="running",
         )
 
-    return application
+    return jsonify(status="ok")
 
 
 app = create_app()
