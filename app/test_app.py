@@ -5,7 +5,7 @@ import pytest
 from app import create_app
 
 
-@pytest.fixture()
+@pytest.fixture(name="client")
 def client_fixture():
     """Создаёт изолированный тестовый клиент Flask."""
     app = create_app()
